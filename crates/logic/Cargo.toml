@@ -1,0 +1,9 @@
+[package]
+name = "closest-second-logic"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Winner-selection logic for the Closest Second Wins OpenVM guest"
+
+[dependencies]
+openvm-sha2 = { git = "https://github.com/openvm-org/openvm.git", tag = "v2.1.0" }
