@@ -1,0 +1,13 @@
+{
+  "round_id": 1,
+  "player_count": 2,
+  "pot_wei": 40000000000000000,
+  "outcome": "winner",
+  "outcome_value": 1,
+  "commitments_root": "0x7564d27783dcd74c0efec9af109b83fc6ad3aca0477ebed2d5f2b58aeea46ff7",
+  "commitments": [
+    "0xf1d2d8b579bff8047ffa638b6dfc21c579eb6883cb197d74732d896e0f7a5fb2",
+    "0xfa309fef489ece15755ead5e5b554742b1d3427b20cab74c1aeceaa3bdc8fae8"
+  ],
+  "public_values_digest": "0x06b8c9c5e0d31e637d0ba93e2bed56aa1da3548e856e51269170df9acec3e55b"
+}

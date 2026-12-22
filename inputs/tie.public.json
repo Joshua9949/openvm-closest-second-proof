@@ -1,0 +1,16 @@
+{
+  "round_id": 9,
+  "player_count": 5,
+  "pot_wei": 60000000000000000,
+  "outcome": "tie",
+  "outcome_value": 9,
+  "commitments_root": "0xcccd273d685711f0896dbdf4377c4070295e5413b6f6e2cfb5f3e1dea2f34622",
+  "commitments": [
+    "0x09c2b08bf40dad752bb84e1032e1644b502164cca62a86aabbaf831797200a0a",
+    "0x2add091c446cefbb937504b5b6dbfe4e0c629e7a9b09f4cf81ce762c9e265b3c",
+    "0x01cd78d26110b0eae765db9d94d2d610e0316685a07a8a16aab034cea8b87cd0",
+    "0x9787e6ca81ef53cacfc21832b78fb44b3226f7c5591993e5ab3026a7fbbe8db2",
+    "0x1f90ee1775ff87d1d5768f0a11faa6f62aba8f20daff9bcdd4d06d7443bdecbe"
+  ],
+  "public_values_digest": "0xa619d15d7d3aee0b8d2b44dc33b463067d694af1f77409972293580d539b8d4a"
+}
