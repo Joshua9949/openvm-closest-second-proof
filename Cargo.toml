@@ -1,0 +1,17 @@
+[package]
+name = "closest-second-proof"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "OpenVM guest proving the Closest Second Wins winner was picked correctly, without revealing the secret or losing guesses"
+
+[workspace]
+members = ["crates/logic", "crates/host"]
+resolver = "2"
+
+[dependencies]
+openvm = { git = "https://github.com/openvm-org/openvm.git", tag = "v2.1.0" }
+closest-second-logic = { path = "crates/logic" }
+
+[profile.release]
+debug = false

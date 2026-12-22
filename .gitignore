@@ -1,0 +1,12 @@
+# Build artifacts
+/target
+/openvm
+
+# App proof generated at the package root by `cargo openvm prove app`
+# (a copy of the sample proof is kept under proofs/)
+/*.app.proof
+
+# Never commit a real round's private input (secret target + openings).
+# The sample inputs under inputs/ are deterministic demo data only.
+*.private.json
+.env
