@@ -1,0 +1,9 @@
+[package]
+name = "closest-second-host"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Host-side sample-round generator for the Closest Second Wins OpenVM guest"
+
+[dependencies]
+closest-second-logic = { path = "../logic" }
